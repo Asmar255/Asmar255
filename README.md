@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Asmar Naeem 👋
+# Hi, I'm Muhammad Asmar Naeem 
 
 **React Native Developer | Frontend Developer**
 
@@ -34,8 +34,6 @@ A responsive multi page agency site with scroll animations, portfolio filtering,
 
 ## Connect With Me
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/linkedin/linkedin-original.svg" width="24" alt="LinkedIn logo" /> [LinkedIn](https://www.linkedin.com/in/asmar-naeem-b95b3b346)
-
-<img src="https://cdn.simpleicons.org/x/000000/ffffff" width="24" alt="X logo" /> [X](https://x.com/AsmarNaeem16120)
-
-<img src="https://cdn.simpleicons.org/gmail" width="24" alt="Gmail logo" /> `muhammad.asmar155@gmail.com`
+[LinkedIn](https://www.linkedin.com/in/asmar-naeem-b95b3b346) &nbsp;&nbsp;|&nbsp;&nbsp;
+[X](https://x.com/AsmarNaeem16120) &nbsp;&nbsp;|&nbsp;&nbsp;
+muhammad.asmar155@gmail.com
